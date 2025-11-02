@@ -1,0 +1,10 @@
+featureIds: 
+- vscontent
+- mermaid-chart-rendering
+- mcp-prompts-resources-sampling
+- ailocalcodereview
+files:
+- vscontent.md
+- mermaid-chart-rendering.md
+- mcp-prompts-resources-sampling.md
+- local-code-review-model-updates.md
